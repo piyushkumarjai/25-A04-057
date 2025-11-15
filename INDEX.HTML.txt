@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio</title>
+ <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <header>
+    <h1>PIYUSH KUMAR</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#education">Education / Skills</a>
+      <a href="#projects">Projects / Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h2>Welcome</h2>
+    <p>Hello! I am Piyush kumar, a passionate developer and a professional basketball player. Explore my portfolio and get to know my work and skills.</p>
+    <img src="PIYUSH.jpg" alt="piyush.kumar" style="max-width: 150px; border-radius: 50%;" />
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a web developer having a great knowlage of HTML, CSS, JAVA SCRIPT, C AND PYTHON language. I have learned these langauges from my college DELHI TECNOLOGICAL UNIVERSITY(DTU) and youtube. My intrest is in playing basketball and web developing. I enjoy working on projects that challenge my creativity and technical skills.</p>
+  </section>
+
+  <section id="education">
+    <h2>Education / Skills</h2>
+    <p><strong>Education:</strong> I have completed my BACHELOR OF TECHNOLOGY(BTECH) in COMPUTER SCIENCE ENGINEERING(CSE) , DELHI TECNOLOGICAL UNIVERSITY(DTU), year: 2021-2025</p>
+    <h3>Skills</h3>
+    <ul class="skills-list">
+      <li>HTML & CSS</li>
+      <li>JavaScript</li>
+      <li>c </li>
+      <li>Python</li>
+      <li>basketball</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects / Portfolio</h2>
+    <div class="project-item">
+      <h3>Project One</h3>
+      <p>A brief description of the project, what it is about, technologies used, and your contribution.</p>
+      <a href="https://github.com/PIYUSH KUMAR/project-one" target="_blank">View on GitHub</a>
+    </div>
+    <div class="project-item">
+      <h3>Project Two</h3>
+      <p>A brief description of the project, highlighting key features and your role in its development.</p>
+      <a href="https://github.com/PIYUSH KUMAR/project-two" target="_blank">View on GitHub</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Information</h2>
+    <p>You can reach me via email or connect with me on social platforms:</p>
+    <ul class="contact-list">
+      <li>Email: <a href="mailto:piyushkumar.4356@gmail.com">piyushkumar.4356@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/piyush-kumar-a53108399/" target="_blank">LinkedIn</a></li>
+      <li><a href="https://github.com/piyushkumarjai/25-A04-057" target="_blank">GitHub</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    &copy; 2025 Piyush kumar. All rights reserved.
+  </footer>
+</body>
+</html>
